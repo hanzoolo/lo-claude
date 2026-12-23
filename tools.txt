@@ -1,0 +1,60 @@
+# Tools pre-allowed for the panel and by `install.sh --allow-tools`: reads + reversible edits.
+# One name per line; lines starting with '#' are comments. '# [group]' starts a group:
+# the panel offers only [common] + the current document's group, so fewer tool
+# definitions travel with every request.
+# [common]
+list_documents
+get_active_document
+get_selection
+describe_object
+open_document
+new_document
+replace_selection
+# [writer]
+get_outline
+get_text
+find_text
+list_styles
+list_comments
+list_tracked_changes
+insert_text
+set_paragraph_text
+delete_paragraphs
+find_replace
+set_paragraph_style
+format_text
+insert_table
+add_comment
+set_track_changes
+# [calc]
+list_sheets
+get_used_range
+read_range
+write_range
+clear_range
+format_range
+manage_sheet
+sort_range
+insert_chart
+recalculate
+# [slides]   (Impress and Draw)
+list_slides
+read_slide
+add_slide
+set_slide_text
+set_notes
+add_text_box
+add_image
+duplicate_slide
+move_slide
+# [math]
+get_formula
+set_formula
+
+# RISKY: in the panel only after ⋯ ▸ Allow save & scripts (next request only); always ask in the terminal.
+#! save_document
+#! export_pdf
+#! close_document
+#! dispatch_command
+#! run_uno_script
+#! delete_slide

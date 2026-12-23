@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ctrl+Alt+Space opens/closes the Claude panel (unused by LibreOffice defaults). Global, so it also
+     fires in the Start Center; AskHandler.dispatch ignores frames without a document. -->
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry" xmlns:xs="http://www.w3.org/2001/XMLSchema" oor:name="Accelerators" oor:package="org.openoffice.Office">
+  <node oor:name="PrimaryKeys">
+    <node oor:name="Global">
+      <node oor:name="SPACE_MOD1_MOD2" oor:op="replace">
+        <prop oor:name="Command"><value xml:lang="en-US">vnd.lo-claude:toggle</value></prop>
+      </node>
+    </node>
+  </node>
+</oor:component-data>
